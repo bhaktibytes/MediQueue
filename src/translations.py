@@ -1,0 +1,126 @@
+"""English and Hindi text used by the MediQueue dashboard."""
+
+DEFAULT_LANGUAGE = "English"
+LANGUAGES = ("English", "हिंदी")
+
+DEPARTMENT_LABEL_KEYS = {
+    "All Departments": "department_all",
+    "Cardiology": "department_cardiology",
+    "General Medicine": "department_general_medicine",
+    "Neurology": "department_neurology",
+    "Orthopedics": "department_orthopedics",
+    "Pediatrics": "department_pediatrics",
+}
+DEPARTMENT_OPTIONS = tuple(DEPARTMENT_LABEL_KEYS)
+
+TRANSLATIONS = {
+    "English": {
+        "page_title": "MediQueue | Hospital Appointments and Wait Times",
+        "subtitle": "Hospital appointments and wait times",
+        "language": "Language",
+        "language_help": "Choose the dashboard language.",
+        "filters": "Filters",
+        "date_range": "Appointment dates",
+        "date_range_help": "Choose the first and last appointment dates.",
+        "department": "Department",
+        "department_help": "Choose one department or show all departments.",
+        "filter_note": "These filters update every number and chart.",
+        "database_missing": "Database not found at {path}. Run `python src/etl.py` to set it up.",
+        "no_database_records": "No appointments found in the database.",
+        "date_range_invalid": "Start date must be on or before end date. Change the date range.",
+        "no_filter_results": "No appointments found for these dates and filters.",
+        "total_appointments": "Total Appointments",
+        "completed_appointments": "Completed Appointments",
+        "cancelled_appointments": "Cancelled Appointments",
+        "average_wait_time": "Average Wait Time",
+        "total_kpi_detail": "{scheduled} scheduled · {no_show} did not arrive",
+        "completed_kpi_detail": "{percent}% completed",
+        "cancelled_kpi_detail": "{percent}% cancelled",
+        "wait_kpi_detail": "Based on completed appointments.",
+        "wait_kpi_detail_empty": "No completed appointments.",
+        "not_available": "Not available",
+        "minutes": "minutes",
+        "section_analytics": "Appointments and Wait Times",
+        "chart_daily": "Daily Appointments",
+        "chart_workload": "Appointments by Department",
+        "chart_status": "Appointment Status",
+        "chart_wait": "Average Wait Time by Department",
+        "axis_date": "Date",
+        "axis_department": "Department",
+        "axis_appointments": "Appointments",
+        "axis_average_wait": "Average Wait Time (Minutes)",
+        "tooltip_average_wait": "Average wait",
+        "no_appointments_chart": "No appointments found.",
+        "no_wait_data": "No completed appointments with wait times.",
+        "status_completed": "Completed",
+        "status_scheduled": "Scheduled",
+        "status_no_show": "Did not arrive",
+        "status_cancelled": "Cancelled",
+        "department_all": "All Departments",
+        "department_cardiology": "Cardiology",
+        "department_general_medicine": "General Medicine",
+        "department_neurology": "Neurology",
+        "department_orthopedics": "Orthopedics",
+        "department_pediatrics": "Pediatrics",
+    },
+    "हिंदी": {
+        "page_title": "MediQueue | अस्पताल अपॉइंटमेंट और इंतज़ार",
+        "subtitle": "अस्पताल की अपॉइंटमेंट और इंतज़ार",
+        "language": "भाषा",
+        "language_help": "डैशबोर्ड की भाषा चुनें।",
+        "filters": "फ़िल्टर",
+        "date_range": "अपॉइंटमेंट की तारीखें",
+        "date_range_help": "पहली और आख़िरी तारीख चुनें।",
+        "department": "विभाग",
+        "department_help": "एक विभाग चुनें या सभी विभाग देखें।",
+        "filter_note": "ये फ़िल्टर सभी आँकड़े और चार्ट बदलते हैं।",
+        "database_missing": "डेटाबेस नहीं मिला: {path}। सेटअप के लिए `python src/etl.py` चलाएँ।",
+        "no_database_records": "डेटाबेस में कोई अपॉइंटमेंट नहीं मिली।",
+        "date_range_invalid": "शुरू की तारीख, आख़िरी तारीख से बाद की नहीं हो सकती। तारीखें बदलें।",
+        "no_filter_results": "इन तारीखों और फ़िल्टर में कोई अपॉइंटमेंट नहीं मिली।",
+        "total_appointments": "कुल अपॉइंटमेंट",
+        "completed_appointments": "पूरी हुई अपॉइंटमेंट",
+        "cancelled_appointments": "रद्द अपॉइंटमेंट",
+        "average_wait_time": "औसत इंतज़ार",
+        "total_kpi_detail": "{scheduled} तय · {no_show} नहीं आए",
+        "completed_kpi_detail": "{percent}% पूरी हुईं",
+        "cancelled_kpi_detail": "{percent}% रद्द",
+        "wait_kpi_detail": "पूरी हुई अपॉइंटमेंट के आधार पर।",
+        "wait_kpi_detail_empty": "कोई अपॉइंटमेंट पूरी नहीं हुई।",
+        "not_available": "उपलब्ध नहीं",
+        "minutes": "मिनट",
+        "section_analytics": "अपॉइंटमेंट और इंतज़ार",
+        "chart_daily": "रोज़ की अपॉइंटमेंट",
+        "chart_workload": "विभाग के अनुसार अपॉइंटमेंट",
+        "chart_status": "अपॉइंटमेंट की स्थिति",
+        "chart_wait": "विभाग के अनुसार औसत इंतज़ार",
+        "axis_date": "तारीख",
+        "axis_department": "विभाग",
+        "axis_appointments": "अपॉइंटमेंट",
+        "axis_average_wait": "औसत इंतज़ार (मिनट)",
+        "tooltip_average_wait": "औसत इंतज़ार",
+        "no_appointments_chart": "कोई अपॉइंटमेंट नहीं मिली।",
+        "no_wait_data": "इंतज़ार के समय वाली कोई पूरी अपॉइंटमेंट नहीं है।",
+        "status_completed": "पूरी हुई",
+        "status_scheduled": "तय",
+        "status_no_show": "नहीं आए",
+        "status_cancelled": "रद्द",
+        "department_all": "सभी विभाग",
+        "department_cardiology": "हृदय रोग",
+        "department_general_medicine": "सामान्य चिकित्सा",
+        "department_neurology": "तंत्रिका रोग",
+        "department_orthopedics": "हड्डी रोग",
+        "department_pediatrics": "बाल रोग",
+    },
+}
+
+
+def translate(key: str, language: str = DEFAULT_LANGUAGE) -> str:
+    """Return a translated dashboard string, raising for missing translations."""
+    return TRANSLATIONS[language][key]
+
+
+def translate_department(department: str, language: str = DEFAULT_LANGUAGE) -> str:
+    """Return a translated department label while retaining its data value."""
+    key = DEPARTMENT_LABEL_KEYS[department]
+    return translate(key, language)

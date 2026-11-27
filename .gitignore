@@ -1,0 +1,52 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.virtualenv/
+__pypackages__/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+
+# Local editor settings
+.vscode/
+
+# Temporary and generated files
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+*.swo
+*~
+*-journal
+*-wal
+*-shm
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+
+# Test, type-checker, and coverage caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
